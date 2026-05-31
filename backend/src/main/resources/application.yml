@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: bus-reservation-api
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/bus_reservation}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:bus-reservation-demo-secret-key-change-in-production-2026}
+    expiration-ms: 86400000
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
